@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anild016.github.io/shifa-prime-hospital/sitemap.xml
